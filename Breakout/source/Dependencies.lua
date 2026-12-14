@@ -4,12 +4,10 @@
 ]]
 
 -- Constants
-
 -- All the game's  global constants
 require "source.constants"
 
 -- Libraries
-
 -- push is a library that allows a game to be drawn at a virtual resolution
 push = require "library.push"
 
@@ -18,7 +16,6 @@ Class = require "library.class"
 
 
 -- States 
-
 -- The state machine class that allows the transition between game states
 require "source.StateMachine"
 
